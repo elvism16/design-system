@@ -35,12 +35,15 @@ const flatten = (node, prefix = [], out = new Map()) => {
   return out;
 };
 
+const sourceOf = new Map(); // Token-Pfad → Quelldatei, für die Doku
+
 const loadSet = async (refs) => {
   const merged = new Map();
   for (const { $ref } of refs) {
     for (const [name, token] of flatten(await loadFile($ref))) {
       if (merged.has(name)) throw new Error(`Token doppelt definiert: ${name} (${$ref})`);
       merged.set(name, token);
+      sourceOf.set(name, $ref.replace(/^\.\//, ''));
     }
   }
   return merged;
@@ -177,4 +180,60 @@ for (const mode of Object.keys(color).filter((m) => m !== 'default')) {
 
 await mkdir(OUT_DIR, { recursive: true });
 await writeFile(path.join(OUT_DIR, 'tokens.css'), `${lines.join('\n')}\n`);
+
+/* ---------- Daten für die Doku in Storybook ---------- */
+// Jeder Token mit aufgelöstem Wert je Farbmodus bzw. Breakpoint. Werte nie von Hand pflegen (SPEC-06).
+const categoryOf = (name) => {
+  const file = sourceOf.get(name) ?? '';
+  if (file.startsWith('primitives')) return 'primitive';
+  if (file.startsWith('base-color')) return 'base-color';
+  if (file.startsWith('specs-elements')) return 'specs';
+  if (file.startsWith('color/')) return 'component-color';
+  if (file.startsWith('breakpoint/')) return 'layout';
+  if (file.startsWith('typography/')) return 'typography';
+  return 'other';
+};
+
+const displayValue = (tokens, name) => {
+  const target = resolveToken(tokens, name);
+  const value = formatValue(name, target.$type, target.$value);
+  if (target.$type === 'dimension' && value.endsWith('rem')) return `${value} (${target.$value.value}px)`;
+  return value;
+};
+
+const docTokens = [];
+for (const name of base.keys()) {
+  const token = base.get(name);
+  const category = categoryOf(name);
+  let values;
+  if (category === 'component-color') {
+    values = Object.fromEntries(Object.keys(color).map((m) => [m, displayValue(context(m, smallest), name)]));
+  } else if (category === 'layout' || category === 'typography') {
+    values = Object.fromEntries(bpOrder.map((b) => [b, displayValue(context('default', b), name)]));
+  } else {
+    values = { all: displayValue(base, name) };
+  }
+  docTokens.push({
+    path: name,
+    css: cssName(name, token),
+    type: token.$type,
+    category,
+    reference: isRef(token.$value) ? token.$value.slice(1, -1) : null,
+    description: token.$description ?? null,
+    values,
+  });
+}
+
+await writeFile(
+  path.join(OUT_DIR, 'tokens.docs.json'),
+  `${JSON.stringify(
+    {
+      colorModes: Object.keys(color),
+      breakpoints: bpOrder.map((name) => ({ name, minWidth: minWidth(name) })),
+      tokens: docTokens,
+    },
+    null,
+    2,
+  )}\n`,
+);
 console.log(`✔︎ ${OUT_DIR}/tokens.css (${base.size} Tokens, Breakpoints: ${bpOrder.join(', ')}, Farbmodi: ${Object.keys(color).join(', ')})`);
