@@ -5,7 +5,8 @@
  * Aufbau der Ausgabe:
  *   :root                                → Grundstock + Farbmodus "default" + kleinster Breakpoint
  *   @media (min-width: …) { :root }      → nur Werte, die sich je Breakpoint ändern
- *   [data-color-mode="on-color"]         → nur Farben, die sich auf dunklen Flächen ändern
+ *   .on-color                            → nur Farben, die sich auf dunklen Flächen ändern
+ *                                          (Klasse laut Figma-Komponentenbeschreibung)
  *
  * CSS-Namen kommen aus Figma (codeSyntax WEB), damit Figma Dev Mode und Code gleich heißen.
  * Läuft parallel zum alten Build (scripts/build-tokens.mjs), bis alle Komponenten umgestellt sind.
@@ -170,7 +171,7 @@ for (const name of larger) {
 for (const mode of Object.keys(color).filter((m) => m !== 'default')) {
   const current = context(mode, smallest);
   const changed = [...color[mode].keys()].filter((key) => cssValue(current, key) !== cssValue(base, key));
-  lines.push('', `/* Farbmodus "${mode}": für dunkle Flächen */`, `[data-color-mode="${mode}"] {`);
+  lines.push('', `/* Farbmodus "${mode}": für dunkle Flächen, gesetzt als Klasse am umgebenden Element */`, `.${mode} {`);
   lines.push(...declarations(current, changed), '}');
 }
 
