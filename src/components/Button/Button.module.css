@@ -1,26 +1,35 @@
+/*
+ * Button nach docs/guardrails/design-ux/components/button.md (Version 0.4.0).
+ * Alle Werte kommen aus tokens/build/v2/tokens.css (Namen wie in Figma Dev Mode).
+ * Fokus: globale Regel in src/styles/focus.css, hier bewusst nicht gesetzt.
+ * Dunkle Flächen: Klasse .on-color am umgebenden Element schaltet die Farb-Tokens um.
+ */
 @layer components {
   .button {
-    /* Mindestgröße: 44 px (WCAG 2.5.8 verlangt nur 24 px, 2.5.5 empfiehlt 44 px) */
-    --_min-size: 2.75rem;
-
     box-sizing: border-box;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    min-block-size: var(--_min-size);
-    min-inline-size: var(--_min-size);
-    padding-block: var(--ds-spacing-inset-sm);
-    padding-inline: var(--ds-spacing-inset-lg);
+    gap: var(--tece-spacing-2xs);
+    /* Höhe wie in Figma. Figma kürzt die Textbox auf die Versalhöhe, im Browser wird stattdessen zentriert. */
+    min-block-size: var(--tece-size-300);
+    padding-block: 0;
+    padding-inline: var(--tece-spacing-md);
 
-    border: var(--ds-border-width-default) solid transparent;
-    border-radius: var(--ds-radius-control);
+    border: var(--tece-spec-button-border-default) solid var(--_border-default);
+    border-radius: var(--tece-spec-button-radii-default);
+    background-color: var(--_bg-default);
+    color: var(--_text-default);
 
-    font-family: var(--ds-typography-label-font-family), system-ui, sans-serif;
-    font-size: var(--ds-typography-label-font-size);
-    font-weight: var(--ds-typography-label-font-weight);
-    line-height: var(--ds-typography-label-line-height);
-    letter-spacing: var(--ds-typography-label-letter-spacing);
+    font-family: var(--tece-typography-utility-button-font-family), system-ui, sans-serif;
+    font-size: var(--tece-typography-utility-button-font-size);
+    font-weight: var(--tece-typography-utility-button-font-weight);
+    /* design-ux:EXC-01: Zeilenhöhe und Schrift-Features nur im Figma-Textstil utility/button, nicht als Token */
+    line-height: 1.2;
+    font-feature-settings: 'ss02' 1, 'liga' 0;
     text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
 
     cursor: pointer;
     transition:
@@ -29,75 +38,213 @@
       color 120ms ease;
   }
 
-  /* Fokus: zweiteiliger Ring (innen hell, außen dunkel) bleibt auf jedem Hintergrund sichtbar */
-  .button:focus-visible {
-    outline: 2px solid var(--ds-color-focus-ring-outer);
-    outline-offset: 2px;
-    box-shadow: 0 0 0 2px var(--ds-color-focus-ring-inner);
+  .icon {
+    display: inline-flex;
+    flex: none;
+    inline-size: var(--tece-size-100);
+    block-size: var(--tece-size-100);
+    color: var(--_icon-default);
   }
 
-  /* ---------- primary ---------- */
-  .primary {
-    background-color: var(--ds-button-primary-background);
-    border-color: var(--ds-button-primary-border);
-    color: var(--ds-button-primary-content);
+  .icon > svg {
+    inline-size: 100%;
+    block-size: 100%;
   }
+
+  /* Im Button zeichnet Figma Icons mit 1px Strich */
+  .icon :where(path, line, polyline, circle, rect) {
+    stroke-width: 1;
+  }
+
+  /* icon-left: rechts mehr Innenabstand als links (Figma) */
+  .iconLeft {
+    padding-inline-end: var(--tece-size-150);
+  }
+
+  /* icon-only: quadratisch, 48 × 48px, Icon 20px */
+  .iconOnly {
+    inline-size: var(--tece-size-300);
+    padding-inline: 0;
+  }
+
+  .iconOnly .icon {
+    inline-size: var(--tece-size-125);
+    block-size: var(--tece-size-125);
+  }
+
+  /* ---------- Zustände ---------- */
 
   @media (hover: hover) {
-    .primary:hover:not(:disabled) {
-      background-color: var(--ds-color-action-primary-hover-background);
-      border-color: var(--ds-color-action-primary-hover-border);
-      color: var(--ds-color-action-primary-hover-content);
+    .button:hover:not(:disabled) {
+      background-color: var(--_bg-hover);
+      border-color: var(--_border-hover);
+      color: var(--_text-hover);
+    }
+
+    .button:hover:not(:disabled) .icon {
+      color: var(--_icon-hover);
     }
   }
 
-  .primary:active:not(:disabled) {
-    background-color: var(--ds-color-action-primary-pressed-background);
-    border-color: var(--ds-color-action-primary-pressed-border);
-    color: var(--ds-color-action-primary-pressed-content);
+  .button:active:not(:disabled) {
+    background-color: var(--_bg-active);
+    border-color: var(--_border-active);
+    color: var(--_text-active);
   }
 
-  .primary:disabled {
-    background-color: var(--ds-color-action-primary-disabled-background);
-    border-color: var(--ds-color-action-primary-disabled-border);
-    color: var(--ds-color-action-primary-disabled-content);
-  }
-
-  /* ---------- outline ---------- */
-  .outline {
-    background-color: var(--ds-button-outline-background);
-    border-color: var(--ds-button-outline-border);
-    color: var(--ds-button-outline-content);
-  }
-
-  @media (hover: hover) {
-    .outline:hover:not(:disabled) {
-      background-color: var(--ds-color-action-primary-outline-hover-background);
-      border-color: var(--ds-color-action-primary-outline-hover-border);
-      color: var(--ds-color-action-primary-outline-hover-content);
-    }
-  }
-
-  /* Für Outline gibt es in Figma keinen Pressed-State: vorerst Hover-Werte */
-  .outline:active:not(:disabled) {
-    background-color: var(--ds-color-action-primary-outline-hover-background);
-    border-color: var(--ds-color-action-primary-outline-hover-border);
-    color: var(--ds-color-action-primary-outline-hover-content);
-  }
-
-  .outline:disabled {
-    background-color: var(--ds-color-action-primary-outline-disabled-background);
-    border-color: var(--ds-color-action-primary-outline-disabled-border);
-    color: var(--ds-color-action-primary-outline-disabled-content);
+  .button:active:not(:disabled) .icon {
+    color: var(--_icon-active);
   }
 
   .button:disabled {
+    background-color: var(--_bg-disabled);
+    border-color: var(--_border-disabled);
+    color: var(--_text-disabled);
     cursor: not-allowed;
+  }
+
+  .button:disabled .icon {
+    color: var(--_icon-disabled);
   }
 
   @media (prefers-reduced-motion: reduce) {
     .button {
       transition: none;
     }
+  }
+
+  /* ---------- Varianten: Farb-Tokens je Zustand ---------- */
+
+  .primary {
+    --_bg-default: var(--tece-color-button-background-primary-default);
+    --_border-default: var(--tece-color-button-border-primary-default);
+    --_text-default: var(--tece-color-button-text-primary-default);
+    --_icon-default: var(--tece-color-button-icon-primary-default);
+    --_bg-hover: var(--tece-color-button-background-primary-hover);
+    --_border-hover: var(--tece-color-button-border-primary-hover);
+    --_text-hover: var(--tece-color-button-text-primary-hover);
+    --_icon-hover: var(--tece-color-button-icon-primary-hover);
+    --_bg-active: var(--tece-color-button-background-primary-active);
+    --_border-active: var(--tece-color-button-border-primary-active);
+    --_text-active: var(--tece-color-button-text-primary-active);
+    --_icon-active: var(--tece-color-button-icon-primary-active);
+    --_bg-disabled: var(--tece-color-button-background-primary-disabled);
+    --_border-disabled: var(--tece-color-button-border-primary-disabled);
+    --_text-disabled: var(--tece-color-button-text-primary-disabled);
+    --_icon-disabled: var(--tece-color-button-icon-primary-disabled);
+  }
+
+  .secondary {
+    --_bg-default: var(--tece-color-button-background-secondary-default);
+    --_border-default: var(--tece-color-button-border-secondary-default);
+    --_text-default: var(--tece-color-button-text-secondary-default);
+    --_icon-default: var(--tece-color-button-icon-secondary-default);
+    --_bg-hover: var(--tece-color-button-background-secondary-hover);
+    --_border-hover: var(--tece-color-button-border-secondary-hover);
+    --_text-hover: var(--tece-color-button-text-secondary-hover);
+    --_icon-hover: var(--tece-color-button-icon-secondary-hover);
+    --_bg-active: var(--tece-color-button-background-secondary-active);
+    --_border-active: var(--tece-color-button-border-secondary-active);
+    --_text-active: var(--tece-color-button-text-secondary-active);
+    --_icon-active: var(--tece-color-button-icon-secondary-active);
+    --_bg-disabled: var(--tece-color-button-background-secondary-disabled);
+    --_border-disabled: var(--tece-color-button-border-secondary-disabled);
+    --_text-disabled: var(--tece-color-button-text-secondary-disabled);
+    --_icon-disabled: var(--tece-color-button-icon-secondary-disabled);
+  }
+
+  .tertiary {
+    --_bg-default: var(--tece-color-button-background-tertiary-default);
+    --_border-default: var(--tece-color-button-border-tertiary-default);
+    --_text-default: var(--tece-color-button-text-tertiary-default);
+    --_icon-default: var(--tece-color-button-icon-tertiary-default);
+    --_bg-hover: var(--tece-color-button-background-tertiary-hover);
+    --_border-hover: var(--tece-color-button-border-tertiary-hover);
+    --_text-hover: var(--tece-color-button-text-tertiary-hover);
+    --_icon-hover: var(--tece-color-button-icon-tertiary-hover);
+    --_bg-active: var(--tece-color-button-background-tertiary-active);
+    --_border-active: var(--tece-color-button-border-tertiary-active);
+    --_text-active: var(--tece-color-button-text-tertiary-active);
+    --_icon-active: var(--tece-color-button-icon-tertiary-active);
+    --_bg-disabled: var(--tece-color-button-background-tertiary-disabled);
+    --_border-disabled: var(--tece-color-button-border-tertiary-disabled);
+    --_text-disabled: var(--tece-color-button-text-tertiary-disabled);
+    --_icon-disabled: var(--tece-color-button-icon-tertiary-disabled);
+  }
+
+  .ghost {
+    --_bg-default: var(--tece-color-button-background-ghost-default);
+    --_border-default: var(--tece-color-button-border-ghost-default);
+    --_text-default: var(--tece-color-button-text-ghost-default);
+    --_icon-default: var(--tece-color-button-icon-ghost-default);
+    --_bg-hover: var(--tece-color-button-background-ghost-hover);
+    --_border-hover: var(--tece-color-button-border-ghost-hover);
+    --_text-hover: var(--tece-color-button-text-ghost-hover);
+    --_icon-hover: var(--tece-color-button-icon-ghost-hover);
+    --_bg-active: var(--tece-color-button-background-ghost-active);
+    --_border-active: var(--tece-color-button-border-ghost-active);
+    --_text-active: var(--tece-color-button-text-ghost-active);
+    --_icon-active: var(--tece-color-button-icon-ghost-active);
+    --_bg-disabled: var(--tece-color-button-background-ghost-disabled);
+    --_border-disabled: var(--tece-color-button-border-ghost-disabled);
+    --_text-disabled: var(--tece-color-button-text-ghost-disabled);
+    --_icon-disabled: var(--tece-color-button-icon-ghost-disabled);
+  }
+
+  .mono.primary {
+    --_bg-default: var(--tece-color-button-mono-background-primary-default);
+    --_border-default: var(--tece-color-button-mono-border-primary-default);
+    --_text-default: var(--tece-color-button-mono-text-primary-default);
+    --_icon-default: var(--tece-color-button-mono-icon-primary-default);
+    --_bg-hover: var(--tece-color-button-mono-background-primary-hover);
+    --_border-hover: var(--tece-color-button-mono-border-primary-hover);
+    --_text-hover: var(--tece-color-button-mono-text-primary-hover);
+    --_icon-hover: var(--tece-color-button-mono-icon-primary-hover);
+    --_bg-active: var(--tece-color-button-mono-background-primary-active);
+    --_border-active: var(--tece-color-button-mono-border-primary-active);
+    --_text-active: var(--tece-color-button-mono-text-primary-active);
+    --_icon-active: var(--tece-color-button-mono-icon-primary-active);
+    --_bg-disabled: var(--tece-color-button-mono-background-primary-disabled);
+    --_border-disabled: var(--tece-color-button-mono-border-primary-disabled);
+    --_text-disabled: var(--tece-color-button-mono-text-primary-disabled);
+    --_icon-disabled: var(--tece-color-button-mono-icon-primary-disabled);
+  }
+
+  .mono.tertiary {
+    --_bg-default: var(--tece-color-button-mono-background-tertiary-default);
+    --_border-default: var(--tece-color-button-mono-border-tertiary-default);
+    --_text-default: var(--tece-color-button-mono-text-tertiary-default);
+    --_icon-default: var(--tece-color-button-mono-icon-tertiary-default);
+    --_bg-hover: var(--tece-color-button-mono-background-tertiary-hover);
+    --_border-hover: var(--tece-color-button-mono-border-tertiary-hover);
+    --_text-hover: var(--tece-color-button-mono-text-tertiary-hover);
+    --_icon-hover: var(--tece-color-button-mono-icon-tertiary-hover);
+    --_bg-active: var(--tece-color-button-mono-background-tertiary-active);
+    --_border-active: var(--tece-color-button-mono-border-tertiary-active);
+    --_text-active: var(--tece-color-button-mono-text-tertiary-active);
+    --_icon-active: var(--tece-color-button-mono-icon-tertiary-active);
+    --_bg-disabled: var(--tece-color-button-mono-background-tertiary-disabled);
+    --_border-disabled: var(--tece-color-button-mono-border-tertiary-disabled);
+    --_text-disabled: var(--tece-color-button-mono-text-tertiary-disabled);
+    --_icon-disabled: var(--tece-color-button-mono-icon-tertiary-disabled);
+  }
+
+  .mono.ghost {
+    --_bg-default: var(--tece-color-button-mono-background-ghost-default);
+    --_border-default: var(--tece-color-button-mono-border-ghost-default);
+    --_text-default: var(--tece-color-button-mono-text-ghost-default);
+    --_icon-default: var(--tece-color-button-mono-icon-ghost-default);
+    --_bg-hover: var(--tece-color-button-mono-background-ghost-hover);
+    --_border-hover: var(--tece-color-button-mono-border-ghost-hover);
+    --_text-hover: var(--tece-color-button-mono-text-ghost-hover);
+    --_icon-hover: var(--tece-color-button-mono-icon-ghost-hover);
+    --_bg-active: var(--tece-color-button-mono-background-ghost-active);
+    --_border-active: var(--tece-color-button-mono-border-ghost-active);
+    --_text-active: var(--tece-color-button-mono-text-ghost-active);
+    --_icon-active: var(--tece-color-button-mono-icon-ghost-active);
+    --_bg-disabled: var(--tece-color-button-mono-background-ghost-disabled);
+    --_border-disabled: var(--tece-color-button-mono-border-ghost-disabled);
+    --_text-disabled: var(--tece-color-button-mono-text-ghost-disabled);
+    --_icon-disabled: var(--tece-color-button-mono-icon-ghost-disabled);
   }
 }
