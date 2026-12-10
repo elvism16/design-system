@@ -1,0 +1,46 @@
+import { Meta } from '@storybook/addon-docs/blocks';
+import { TokenTable, ComponentColorTable, ResponsiveTable, TypeSpecimen } from './TokenDocs';
+
+<Meta title="Foundations/Design Tokens (neu)" />
+
+# Design Tokens (neu)
+
+Diese Seite zeigt den aktuellen Export aus Figma (`tokens/source/`). Sie wird bei jedem `pnpm tokens` neu erzeugt. Werte werden hier nie von Hand gepflegt.
+
+Die CSS-Namen sind dieselben wie in Figma Dev Mode. Für dunkle Flächen gibt es den Farbmodus `on-color`, gesetzt über die Klasse `.on-color` am umgebenden Element. Abstände, Raster und Textstile ändern sich je Breakpoint.
+
+Verbindliche Regeln zur Verwendung stehen in `docs/guardrails/design-ux/DESIGN.md`, freigegebene Farbkombinationen in `docs/guardrails/design-ux/contrast-matrix.md`.
+
+## Basisfarben
+
+<TokenTable category="base-color" />
+
+## Komponentenfarben
+
+Je Komponente die Werte im Farbmodus `default` (helle Flächen) und `on-color` (dunkle Flächen). Die Farbfelder für `on-color` stehen auf `bg.brand-default`.
+
+<ComponentColorTable />
+
+## Textstile
+
+Muster in der Größe des aktuellen Breakpoints. Zum Vergleichen das Fenster schmaler oder breiter ziehen.
+
+<TypeSpecimen />
+
+<ResponsiveTable category="typography" groupDepth={2} />
+
+## Abstände und Raster
+
+Werte, die sich gegenüber dem kleineren Breakpoint ändern, sind markiert.
+
+<ResponsiveTable category="layout" />
+
+## Komponentenmaße
+
+<TokenTable category="specs" />
+
+## Primitive
+
+Grundwerte. Komponenten verwenden Farb- und Schrift-Primitive nicht direkt (design-ux:TOK-01).
+
+<TokenTable category="primitive" groupDepth={2} />
