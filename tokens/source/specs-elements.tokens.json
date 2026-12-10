@@ -1,0 +1,216 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Figma collection 'specs-elements', mode 'default'",
+  "$extensions": {
+    "com.figma": {
+      "collection": "specs-elements",
+      "mode": "default"
+    }
+  },
+  "button": {
+    "radii": {
+      "default": {
+        "$type": "dimension",
+        "$value": "{radii.012}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-button-radii-default)"
+            },
+            "scopes": [
+              "CORNER_RADIUS"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "border": {
+      "default": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-button-border-default)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "active": {
+        "$type": "dimension",
+        "$value": "{border.md}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-button-border-active)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "field": {
+    "radii": {
+      "default": {
+        "$type": "dimension",
+        "$value": "{radii.000}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-radii-default)"
+            },
+            "scopes": [
+              "CORNER_RADIUS"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "border": {
+      "default-all": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-border-default-all)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "default-left": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-border-default-left)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "default-top": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-border-default-top)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "default-right": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-border-default-right)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "stroke-bottom": {
+        "$type": "dimension",
+        "$value": "{border.xs}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-spec-field-border-stroke-bottom)"
+            },
+            "scopes": [
+              "STROKE_FLOAT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "focus": {
+    "radius": {
+      "$type": "dimension",
+      "$value": "{radii.012}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spec-focus-radius)"
+          },
+          "scopes": [
+            "CORNER_RADIUS"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "width": {
+      "$type": "dimension",
+      "$value": "{border.md}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spec-focus-width)"
+          },
+          "scopes": [
+            "STROKE_FLOAT"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 0,
+        "unit": "px"
+      },
+      "$description": "Distance between element edge and focus ring. Code only (outline-offset).",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spec-focus-offset)"
+          },
+          "type": "float"
+        }
+      }
+    }
+  }
+}

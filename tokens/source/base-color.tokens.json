@@ -1,0 +1,1686 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Figma collection 'base-color', mode 'base'",
+  "$extensions": {
+    "com.figma": {
+      "collection": "base-color",
+      "mode": "base"
+    }
+  },
+  "text": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.neutral.1000}",
+      "$description": "Used as the main text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-primary)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$description": "Used for e.g. introduction paragraphs and help texts that are coupled with form elements.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-secondary)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "support": {
+      "$type": "color",
+      "$value": "{color.neutral.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-support)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.neutral.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-placeholder)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.400}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-disabled)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "read-only": {
+      "$type": "color",
+      "$value": "{color.neutral.900}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-read-only)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "link": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-link)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "link-hover": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-link-hover)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-contrast": {
+      "$type": "color",
+      "$value": "{color.brand.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-brand-contrast)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-default": {
+      "$type": "color",
+      "$value": "{color.brand.800}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-brand-default)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-muted": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-brand-muted)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-subtle": {
+      "$type": "color",
+      "$value": "{color.brand.500}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-brand-subtle)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-faint": {
+      "$type": "color",
+      "$value": "{color.brand.300}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-brand-faint)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-contrast": {
+      "$type": "color",
+      "$value": "{color.accent.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-accent-contrast)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-strong": {
+      "$type": "color",
+      "$value": "{color.accent.700}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-accent-strong)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-default": {
+      "$type": "color",
+      "$value": "{color.accent.500}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-accent-default)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-subtle": {
+      "$type": "color",
+      "$value": "{color.accent.300}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-accent-subtle)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-faint": {
+      "$type": "color",
+      "$value": "{color.accent.100}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-accent-faint)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "on-color": {
+      "$type": "color",
+      "$value": "{color.alpha.light.0}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-on-color)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "on-color-secondary": {
+      "$type": "color",
+      "$value": "{color.alpha.light.30}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-on-color-secondary)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.traffic.rose-700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-text-error)"
+          },
+          "scopes": [
+            "TEXT_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    }
+  },
+  "icon": {
+    "primary": {
+      "$type": "color",
+      "$value": "{color.neutral.1000}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-primary)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "secondary": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-secondary)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "support": {
+      "$type": "color",
+      "$value": "{color.neutral.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-support)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "placeholder": {
+      "$type": "color",
+      "$value": "{color.neutral.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-placeholder)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.400}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-disabled)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "read-only": {
+      "$type": "color",
+      "$value": "{color.neutral.900}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-read-only)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "link": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-link)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "link-hover": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-link-hover)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-contrast": {
+      "$type": "color",
+      "$value": "{color.brand.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-brand-contrast)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-default": {
+      "$type": "color",
+      "$value": "{color.brand.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-brand-default)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-muted": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-brand-muted)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-subtle": {
+      "$type": "color",
+      "$value": "{color.brand.500}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-brand-subtle)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-faint": {
+      "$type": "color",
+      "$value": "{color.brand.300}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-brand-faint)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-contrast": {
+      "$type": "color",
+      "$value": "{color.accent.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-accent-contrast)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-strong": {
+      "$type": "color",
+      "$value": "{color.accent.700}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-accent-strong)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-default": {
+      "$type": "color",
+      "$value": "{color.accent.500}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-accent-default)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-subtle": {
+      "$type": "color",
+      "$value": "{color.accent.300}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-accent-subtle)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-faint": {
+      "$type": "color",
+      "$value": "{color.accent.100}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-accent-faint)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "on-color": {
+      "$type": "color",
+      "$value": "{color.alpha.light.0}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-on-color)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "on-color-secondary": {
+      "$type": "color",
+      "$value": "{color.alpha.light.30}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-on-color-secondary)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.traffic.rose-700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-error)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.traffic.green-700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-success)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-20": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.20}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-alpha-dark-20)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-60": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.60}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-icon-alpha-dark-60)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    }
+  },
+  "bg": {
+    "white": {
+      "$type": "color",
+      "$value": "{color.neutral.0}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-white)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{color.neutral.50}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-default)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "pale": {
+      "$type": "color",
+      "$value": "{color.neutral.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-pale)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "faint": {
+      "$type": "color",
+      "$value": "{color.neutral.150}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-faint)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{color.neutral.200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-subtle)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "muted": {
+      "$type": "color",
+      "$value": "{color.neutral.250}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-muted)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "deep": {
+      "$type": "color",
+      "$value": "{color.neutral.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-deep)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-strong)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "contrast": {
+      "$type": "color",
+      "$value": "{color.neutral.900}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-contrast)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-disabled)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-default": {
+      "$type": "color",
+      "$value": "{color.brand.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-default)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-deep": {
+      "$type": "color",
+      "$value": "{color.brand.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-deep)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-muted": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-muted)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-soft": {
+      "$type": "color",
+      "$value": "{color.brand.500}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-soft)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-faint": {
+      "$type": "color",
+      "$value": "{color.brand.300}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-subtle)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-pale": {
+      "$type": "color",
+      "$value": "{color.brand.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-brand-pale)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-default": {
+      "$type": "color",
+      "$value": "{color.accent.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-accent-default)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-muted": {
+      "$type": "color",
+      "$value": "{color.accent.700}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-accent-muted)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-soft": {
+      "$type": "color",
+      "$value": "{color.accent.500}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-accent-soft)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-subtle": {
+      "$type": "color",
+      "$value": "{color.accent.300}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-accent-subtle)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-pale": {
+      "$type": "color",
+      "$value": "{color.accent.100}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-accent-pale)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "overlay": {
+      "$type": "color",
+      "$value": "{color.alpha.core.20}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-overlay)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "hiddenFromPublishing": true,
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.traffic.green-200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-success)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.traffic.rose-200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-error)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "{color.traffic.yellow-200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-warning)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-95": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.95}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-dark-95)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-90": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.90}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-dark-90)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-80": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.80}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-dark-80)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-light-90": {
+      "$type": "color",
+      "$value": "{color.alpha.light.90}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-light-90)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-light-60": {
+      "$type": "color",
+      "$value": "{color.alpha.light.60}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-light-60)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-light-20": {
+      "$type": "color",
+      "$value": "{color.alpha.light.20}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-light-20)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-light-10": {
+      "$type": "color",
+      "$value": "{color.alpha.light.10}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-alpha-light-10)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "transparent": {
+      "$type": "color",
+      "$value": "{color.alpha.light.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-background-transparent)"
+          },
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    }
+  },
+  "border": {
+    "disabled": {
+      "$type": "color",
+      "$value": "{color.neutral.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-disabled)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "faint": {
+      "$type": "color",
+      "$value": "{color.neutral.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-faint)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "subtle": {
+      "$type": "color",
+      "$value": "{color.neutral.200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-subtle)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "default": {
+      "$type": "color",
+      "$value": "{color.neutral.400}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-default)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "strong": {
+      "$type": "color",
+      "$value": "{color.neutral.600}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-strong)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "contrast": {
+      "$type": "color",
+      "$value": "{color.neutral.800}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-contrast)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-default": {
+      "$type": "color",
+      "$value": "{color.brand.900}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-brand-default)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "brand-subtle": {
+      "$type": "color",
+      "$value": "{color.brand.700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-brand-subtle)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-contrast": {
+      "$type": "color",
+      "$value": "{color.accent.900}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-accent-strong)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-strong": {
+      "$type": "color",
+      "$value": "{color.accent.700}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-accent-subtle)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "accent-default": {
+      "$type": "color",
+      "$value": "{color.accent.500}",
+      "$description": "Used as the accent text color throughout the UI.",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-accent-default)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "on-color": {
+      "faint": {
+        "$type": "color",
+        "$value": "{color.alpha.light.80}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-faint)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "subtle": {
+        "$type": "color",
+        "$value": "{color.alpha.light.70}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-subtle)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "default": {
+        "$type": "color",
+        "$value": "{color.alpha.light.50}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-default)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "strong": {
+        "$type": "color",
+        "$value": "{color.alpha.light.30}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-strong)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "contrast": {
+        "$type": "color",
+        "$value": "{color.alpha.light.0}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-contrast)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "brand": {
+        "$type": "color",
+        "$value": "{color.brand.700}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-brand)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "accent-default": {
+        "$type": "color",
+        "$value": "{color.accent.500}",
+        "$description": "Used as the accent text color throughout the UI.",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-accent-default)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      },
+      "accent-subtle": {
+        "$type": "color",
+        "$value": "{color.accent.700}",
+        "$description": "Used as the accent text color throughout the UI.",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-color-border-on-color-accent-subtle)"
+            },
+            "scopes": [
+              "STROKE_COLOR"
+            ],
+            "collectionName": "primitives"
+          }
+        }
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "{color.traffic.rose-700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-error)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "transparent": {
+      "$type": "color",
+      "$value": "{color.alpha.light.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-transparent)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "success-100": {
+      "$type": "color",
+      "$value": "{color.traffic.green-100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-success-100)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "success-300": {
+      "$type": "color",
+      "$value": "{color.traffic.green-300}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-success-300)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-70": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.70}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-alpha-dark-70)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-40": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.40}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-alpha-dark-40)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-10": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.10}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-alpha-dark-10)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "alpha-dark-50": {
+      "$type": "color",
+      "$value": "{color.alpha.dark.50}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-alpha-dark-50)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "{color.traffic.green-700}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-success)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    },
+    "focus": {
+      "$type": "color",
+      "$value": "{color.base.focus}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-color-border-focus)"
+          },
+          "scopes": [
+            "STROKE_COLOR"
+          ],
+          "collectionName": "primitives"
+        }
+      }
+    }
+  }
+}

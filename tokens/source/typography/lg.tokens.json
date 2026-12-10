@@ -1,0 +1,3529 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Figma collection 'typography', mode 'lg'",
+  "$extensions": {
+    "com.figma": {
+      "collection": "typography",
+      "mode": "lg"
+    }
+  },
+  "heading": {
+    "display-1": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-1-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-1-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.300}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-1-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-1-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "display-2": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-2-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-2-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.300}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-2-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-display-2-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h1": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h1-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h1-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.275}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h1-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h1-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h2": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h2-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h2-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.200}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h2-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h2-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h3": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h3-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h3-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.200}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h3-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h3-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h4": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.150}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h4-light": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-light-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-light-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.150}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-light-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h4-light-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h5": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.125}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h5-light": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-light-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-light-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.125}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-light-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h5-light-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "h6": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h6-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h6-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h6-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-h6-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "accordion-title": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-accordion-title-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-accordion-title-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.150}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-accordion-title-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-heading-accordion-title-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "paragraph": {
+    "lead": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.125}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "lead-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.125}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-lead-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "body": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "body-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-body-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "paragraph-small": {
+    "body": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "body-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-paragraph-small-body-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "data-table": {
+    "heading": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-heading-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-heading-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-heading-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-heading-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "body": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "body-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "hiddenFromPublishing": true,
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-data-table-body-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "utility": {
+    "support-text": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "support-text-large": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-large-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-large-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-large-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-support-text-large-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "blockquote": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-blockquote-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-blockquote-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.200}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-blockquote-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-blockquote-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "footnote": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "link": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-link-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-link-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-link-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-link-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "footnote-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-footnote-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "add-on-text": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-add-on-text-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-add-on-text-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-add-on-text-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-add-on-text-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "badge": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "badge-small": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.code}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-small-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-small-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-small-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-badge-small-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "button": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "button-link": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-link-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-link-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-link-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-link-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "button-small": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-small-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-small-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-small-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-button-small-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "caption": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-caption-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-caption-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-caption-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-caption-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "label-small": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-small-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-small-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-small-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-small-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "label": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "label-strong": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-strong-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-strong-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-strong-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-label-strong-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "input-text": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "input-text-large": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-large-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-large-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-large-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-input-text-large-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tag-small": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-small-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-small-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-small-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-small-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tag-medium": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-medium-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-medium-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-medium-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-medium-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tag-large": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-large-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-large-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-large-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-large-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tag-number": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-number-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-number-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.075}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-number-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-tag-number-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "code": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.code}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-code-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-code-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-code-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-utility-code-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  },
+  "navigation": {
+    "main": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-main-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-main-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-main-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-main-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "meta": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-meta-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-meta-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-meta-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-meta-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "sub": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-sub-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-sub-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-sub-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-sub-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "bottom-nav": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-bottom-nav-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-bottom-nav-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.063}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-bottom-nav-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-bottom-nav-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "breadcrumb": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-breadcrumb-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-breadcrumb-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.087}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-breadcrumb-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-breadcrumb-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "menu-button": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-button-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-button-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-button-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-button-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "menu-a": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-a-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-a-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-a-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-a-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "menu-b": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-b-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.regular}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-b-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-b-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.400}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-menu-b-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tab-medium": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-medium-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-medium-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.100}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-medium-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-medium-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    },
+    "tab-large": {
+      "font-family": {
+        "$type": "fontFamily",
+        "$value": "{fonts.font-family.sans}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-large-font-family)"
+            },
+            "scopes": [
+              "FONT_FAMILY"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-style": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-style.medium}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-large-font-style)"
+            },
+            "scopes": [
+              "FONT_STYLE"
+            ],
+            "collectionName": "primitives",
+            "type": "string"
+          }
+        }
+      },
+      "font-size": {
+        "$type": "dimension",
+        "$value": "{fonts.font-size.112}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-large-font-size)"
+            },
+            "scopes": [
+              "FONT_SIZE"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      },
+      "font-weight": {
+        "$type": "fontWeight",
+        "$value": "{fonts.font-weight.500}",
+        "$extensions": {
+          "com.figma": {
+            "codeSyntax": {
+              "WEB": "var(--tece-typography-navigation-tab-large-font-weight)"
+            },
+            "scopes": [
+              "FONT_WEIGHT"
+            ],
+            "collectionName": "primitives",
+            "type": "float"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/resolver.json",
+  "name": "TECE Design Tokens",
+  "version": "2025.10",
+  "description": "Generated from Figma variables export c42115aa-export.json",
+  "sets": {
+    "foundation": {
+      "description": "Single-mode collections: primitives, base-color, specs-elements",
+      "sources": [
+        {
+          "$ref": "./primitives.tokens.json"
+        },
+        {
+          "$ref": "./base-color.tokens.json"
+        },
+        {
+          "$ref": "./specs-elements.tokens.json"
+        }
+      ]
+    }
+  },
+  "modifiers": {
+    "color-mode": {
+      "description": "Figma collection 'color' (component colours)",
+      "default": "default",
+      "contexts": {
+        "default": [
+          {
+            "$ref": "./color/default.tokens.json"
+          }
+        ],
+        "on-color": [
+          {
+            "$ref": "./color/on-color.tokens.json"
+          }
+        ]
+      }
+    },
+    "breakpoint": {
+      "description": "Figma collections 'breakpoint' and 'typography' (shared modes)",
+      "default": "xl",
+      "contexts": {
+        "xl": [
+          {
+            "$ref": "./breakpoint/xl.tokens.json"
+          },
+          {
+            "$ref": "./typography/xl.tokens.json"
+          }
+        ],
+        "lg": [
+          {
+            "$ref": "./breakpoint/lg.tokens.json"
+          },
+          {
+            "$ref": "./typography/lg.tokens.json"
+          }
+        ],
+        "md": [
+          {
+            "$ref": "./breakpoint/md.tokens.json"
+          },
+          {
+            "$ref": "./typography/md.tokens.json"
+          }
+        ],
+        "sm": [
+          {
+            "$ref": "./breakpoint/sm.tokens.json"
+          },
+          {
+            "$ref": "./typography/sm.tokens.json"
+          }
+        ]
+      }
+    }
+  },
+  "resolutionOrder": [
+    {
+      "$ref": "#/sets/foundation"
+    },
+    {
+      "$ref": "#/modifiers/color-mode"
+    },
+    {
+      "$ref": "#/modifiers/breakpoint"
+    }
+  ]
+}

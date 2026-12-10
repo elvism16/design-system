@@ -1,0 +1,446 @@
+{
+  "$schema": "https://www.designtokens.org/schemas/2025.10/format.json",
+  "$description": "Figma collection 'breakpoint', mode 'xl'",
+  "$extensions": {
+    "com.figma": {
+      "collection": "breakpoint",
+      "mode": "xl"
+    }
+  },
+  "grid": {
+    "device-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1440,
+        "unit": "px"
+      },
+      "$description": "Reference artboard width per breakpoint (sm 390, md 834, lg 1024, xl 1440).",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-grid-device-width)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "type": "float"
+        }
+      }
+    },
+    "first-view-height": {
+      "$type": "dimension",
+      "$value": {
+        "value": 900,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-grid-first-view-height)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ],
+          "type": "float"
+        }
+      }
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 12,
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-grid-columns)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "type": "float"
+        }
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-grid-gutter)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "type": "float"
+        }
+      }
+    },
+    "offset": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      },
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-grid-offset)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "type": "float"
+        }
+      }
+    }
+  },
+  "spacing": {
+    "6xs": {
+      "$type": "dimension",
+      "$value": "{size.000}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-6xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "5xs": {
+      "$type": "dimension",
+      "$value": "{size.012}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-5xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "4xs": {
+      "$type": "dimension",
+      "$value": "{size.025}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-4xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "3xs": {
+      "$type": "dimension",
+      "$value": "{size.037}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-3xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "2xs": {
+      "$type": "dimension",
+      "$value": "{size.050}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-2xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "{size.075}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-xs)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "{size.100}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-sm)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "{size.125}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-md)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "{size.150}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-lg)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "{size.200}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "{size.250}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-2xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "3xl": {
+      "$type": "dimension",
+      "$value": "{size.300}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-3xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "4xl": {
+      "$type": "dimension",
+      "$value": "{size.350}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-4xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "5xl": {
+      "$type": "dimension",
+      "$value": "{size.400}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-5xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "6xl": {
+      "$type": "dimension",
+      "$value": "{size.450}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-6xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "7xl": {
+      "$type": "dimension",
+      "$value": "{size.500}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-7xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "8xl": {
+      "$type": "dimension",
+      "$value": "{size.550}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-8xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "9xl": {
+      "$type": "dimension",
+      "$value": "{size.600}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-9xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    },
+    "10xl": {
+      "$type": "dimension",
+      "$value": "{size.750}",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-spacing-10xl)"
+          },
+          "scopes": [
+            "WIDTH_HEIGHT",
+            "GAP"
+          ],
+          "collectionName": "primitives",
+          "type": "float"
+        }
+      }
+    }
+  },
+  "breakpoint": {
+    "min-width": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1440,
+        "unit": "px"
+      },
+      "$description": "Mobile-first media query threshold: sm 0, md >=834, lg >=1024, xl >=1440. Code only (used to generate @media rules).",
+      "$extensions": {
+        "com.figma": {
+          "codeSyntax": {
+            "WEB": "var(--tece-breakpoint-min-width)"
+          },
+          "type": "float"
+        }
+      }
+    }
+  }
+}
