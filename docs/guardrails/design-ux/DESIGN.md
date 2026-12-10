@@ -1,7 +1,7 @@
 ---
 name: "TECE – Guardrails Design System und UX"
 area: design-ux
-version: "0.5.1"
+version: "0.5.2"
 status: draft               # draft | review | binding (siehe README, Abschnitt 4)
 owner: "{{NAME}}, UX/CX"
 last_reviewed: "{{JJJJ-MM-TT}}"
@@ -12,7 +12,7 @@ sources:
   component_specs: "docs/guardrails/design-ux/components/"
 ---
 
-# {{PROJEKTNAME}} – Guardrails Design System und UX
+# TECE – Guardrails Design System und UX
 
 <!--
 ANLEITUNG
@@ -24,7 +24,7 @@ ANLEITUNG
 
 ## 1. Zweck und Geltungsbereich
 
-Diese Datei legt die Guardrails für das Designsystem und die User Experience von {{PROJEKTNAME}} fest. Sie richtet sich an alle Projektbeteiligten und an Agenten, die Gestaltung, Verhalten oder Inhalte der Website umsetzen oder prüfen.
+Diese Datei legt die Guardrails für das Designsystem und die User Experience von TECE fest. Sie richtet sich an alle Projektbeteiligten und an Agenten, die Gestaltung, Verhalten oder Inhalte der Website umsetzen oder prüfen.
 
 Die Regeln beschreiben, **was** Nutzer:innen erleben und **welches Ergebnis** erreicht werden muss. Sie legen nicht fest, **wie** das technisch umgesetzt wird. Technische Vorgaben stehen in `frontend/` und `backend/`.
 
@@ -322,7 +322,9 @@ Zusätzlich zu den allgemeinen Agentenregeln in der README gilt:
 
 | ID | Regel | Ort | Begründung | Genehmigt von | Gültig bis |
 |---|---|---|---|---|---|
-| — | — | — | Derzeit keine Ausnahmen. EXC-01 und EXC-02 sind mit dem Export vom 2026-12-10 entfallen. | — | — |
+| EXC-01 | TOK-02 | Textstile, zuerst `utility.button` im Button | Zeilenhöhe und Schrift-Features sind nur im Figma-Textstil hinterlegt, nicht als Token (OP-21). Sie werden aus dem Figma-Textstil übernommen. | {{Name}}, UX/CX | Klärung OP-21 |
+
+Die früheren Ausnahmen gleichen Namens zum alten Export sind am 2026-12-10 entfallen.
 
 ## 20. Offene Punkte
 
@@ -361,6 +363,7 @@ OP-01 bis OP-15 stammen aus der Prüfung des alten Exports und wurden am 2026-12
 
 | Version | Datum | Änderung | Autor:in |
 |---|---|---|---|
+| 0.5.2 | 2026-12-10 | Ausnahme EXC-01 für Zeilenhöhe und Schrift-Features ohne Token (bis OP-21). | {{…}} |
 | 0.5.1 | 2026-12-10 | Ablage im Projekt-Repository: Tokens unter `tokens/source/`, Guardrails unter `docs/guardrails/`. Pfade angepasst. | {{…}} |
 | 0.5.0 | 2026-12-10 | Neuer Token-Export eingearbeitet (DTCG 2025.10, Farbmodi `default`/`on-color`, Breakpoints `sm` bis `xl`). Abschnitte 4 bis 9 auf neue Token-Namen umgestellt, TOK-08 bis TOK-10 und COL-07, COL-08 ergänzt, A11Y-02 auf die Fokus-Tokens umgestellt. Alpha-Farben korrigiert. Kontrastmatrix neu erzeugt. EXC-01 und EXC-02 entfallen. OP-01 bis OP-16 geprüft, OP-17 bis OP-26 neu. | {{…}} |
 | 0.4.0 | 2026-12-10 | Token-Datei als veraltet markiert, Figma-Variablen bis zum neuen Export maßgeblich (OP-16). Benennung von Varianten und Zuständen nach Figma (`active` statt `pressed`). Links im Button-Stil zugelassen: INT-01 neu gefasst, INT-06 bis INT-08 ergänzt. OP-06 und OP-13 erledigt. | {{…}} |
