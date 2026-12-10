@@ -4,6 +4,7 @@
 @import '../../tokens/build/theme-light.css' layer(tokens);
 @import '../../tokens/build/theme-dark.css' layer(tokens);
 @import '../../tokens/build/v2/tokens.css' layer(tokens);
+@import './focus.css';
 
 :root { color-scheme: light; }
 [data-theme="dark"] { color-scheme: dark; }

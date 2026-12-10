@@ -1,0 +1,18 @@
+/*
+ * Globale Fokus-Regel für alle Bedienelemente.
+ * Figma: Komponente „Focus“. Guardrails: design-ux:A11Y-02.
+ *
+ * Komponenten setzen keinen eigenen Fokus, sondern verlassen sich auf diese Regel.
+ * Die Kontur folgt dem Eckenradius des Elements (beim Button gleich focus.radius).
+ */
+@layer base {
+  :focus-visible {
+    outline: var(--tece-spec-focus-width) solid var(--tece-color-focus-color);
+    outline-offset: var(--tece-spec-focus-offset);
+  }
+
+  /* Dunkle Flächen: Farbmodus on-color am umgebenden Element */
+  .on-color :focus-visible {
+    outline-color: var(--tece-color-focus-on-color);
+  }
+}
