@@ -2,19 +2,19 @@
 # Platzhalter durch GitHub-Benutzer oder Teams ersetzen, z. B. @tece/ux
 
 # Gemeinsame Dateien: alle Bereichsverantwortlichen
-/CLAUDE.md                     {{@design-ux}} {{@frontend}} {{@backend}}
-/docs/guardrails/README.md     {{@design-ux}} {{@frontend}} {{@backend}}
+/CLAUDE.md                     @elvism16 @elvism16 @elvism16
+/docs/guardrails/README.md     @elvism16 @elvism16 @elvism16
 
 # Design und UX
-/docs/guardrails/design-ux/    {{@design-ux}}
-/tokens/source/                {{@design-ux}}
+/docs/guardrails/design-ux/    @elvism16
+/tokens/source/                @elvism16
 
 # Frontend
-/docs/guardrails/frontend/     {{@frontend}}
-/tokens/build/                 {{@frontend}}
-/scripts/                      {{@frontend}}
-/src/                          {{@frontend}}
-/.storybook/                   {{@frontend}}
+/docs/guardrails/frontend/     @elvism16
+/tokens/build/                 @elvism16
+/scripts/                      @elvism16
+/src/                          @elvism16
+/.storybook/                   @elvism16
 
 # Backend
-/docs/guardrails/backend/      {{@backend}}
+/docs/guardrails/backend/      @elvism16
