@@ -45,6 +45,8 @@ Erstelle daraus einen Entwurf der Implementierungsspezifikation.
 
 ## 2. Komponente umsetzen
 
+> In Claude Code gibt es diesen Ablauf als Skill: `/komponente-umsetzen <komponente>` (`.claude/skills/komponente-umsetzen/`). Der Skill lässt das Ergebnis zusätzlich vom Subagent `abnahme-pruefer` (`.claude/agents/`) prüfen. Der Prompt unten ist für andere Werkzeuge oder für Einzelfälle gedacht.
+
 **Voraussetzungen**
 
 - Figma-Komponente ist fertig, Tokens sind exportiert (`tokens/source/`).
